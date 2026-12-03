@@ -31,6 +31,10 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Karla:wght@400;500&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+
+  <!-- Polyfill XSLT: serve a Chrome/Edge, che hanno rimosso XSLTProcessor.
+       PRIMA di edition.js. Senza defer/async, così è sincrono. -->
+  <script src="https://cdn.jsdelivr.net/npm/xslt-polyfill@1.0.2/xslt-polyfill.min.js"></script>
 </head>
 
 <body>
@@ -63,7 +67,7 @@
     </a>
     at the University of Bologna.
   </footer>
-  <script src="js\edition.js"></script>
+  <script src="js/edition.js"></script>
 </body>
 
 </html>
